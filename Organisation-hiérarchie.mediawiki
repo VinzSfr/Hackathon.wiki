@@ -1,0 +1,25 @@
+<dl>
+    <dt>app</dt>
+    <dd>dossier contenant tous les fichiers spécifiques à l'application</dd>
+
+    <dt>app/Controller</dt>
+    <dd>contient les controllers de chaque page et fonctionnalités de l'application</dd>
+
+    <dt>app/Entity</dt>
+        <dd>permet de manipuler un enregistrement seul</dd>
+
+    <dt>app/Table</dt>
+        <dd>correspond au modèle, on y stocke les requêtes</dd>
+
+    <dt>app/Views</dt>
+        <dd>correspond à la vue, on y met les vues html des pages</dd>
+<hr />
+    <dt>config</dt>
+        <dd>contient les fichiers de configuration (accès bdd...)</dd>
+<hr />
+    <dt>core</dt>
+        <dd>contient les classes parentes des contrôleurs et modèles, les classes sont indépendantes de l'application et contiennent des méthodes plus génériques</dd>
+<hr />
+    <dt>public</dt>
+        <dd>contient les seuls fichiers "accessibles" aux utilisateurs, le minimum de php doit s'y trouver</dd>    
+</dl>
